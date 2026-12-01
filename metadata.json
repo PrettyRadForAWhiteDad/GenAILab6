@@ -1,0 +1,10 @@
+{
+  "name": "ShelfScope — Competitive Brand & Shelf Auditor",
+  "description": "Field retail execution platform for auditing shelf displays, share-of-shelf, promotional compliance, historical pricing, and stockout alerts.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
